@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Event Booster - Мероприятия</title>
+    
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+          <h1>FIND BEST EVENTS
+AROUND THE WORLD</h1>
+            </nav>
+        </div>
+        <section class="filters">
+            <div class="container">
+                <div class="filters-bar">
+                    <input type="text" id="search-input" class="filter-input" placeholder="Ведіть слово англійською мовою">
+                    
+                    <select id="city-select" class="filter-select">
+                        <option value="">Все города</option>
+                        <option value="New York">New York</option>
+                        <option value="Los Angeles">Los Angeles</option>
+                        <option value="Chicago">Chicago</option>
+                        <option value="Miami">Miami</option>
+                        <option value="Toronto">Toronto</option>
+                        <option value="London">London</option>
+                    </select>
+
+                    <button id="search-button" class="search-button">Найти Мероприятия</button>
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <main class="main">
+        
+        <section class="events">
+            <div class="container">
+                
+                <div class="events-grid" id="events-container">
+                    <p id="loading-message">Загрузка мероприятий...</p>
+                </div>
+            </div>
+
+
+        </section>
+        <div id="event-modal" class="modal-overlay">
+    <div class="modal-content">
+        <button id="close-modal" class="modal-close-btn">&times;</button>
+        
+        <div class="modal-header">
+            <img id="modal-image" src="" alt="Event Image">
+        </div>
+        
+        <div class="modal-body">
+            <span id="modal-date" class="modal-badge"></span>
+            <h2 id="modal-title"></h2>
+            
+            <div class="modal-info-grid">
+                <div class="info-item">
+                    <i class="icon">📍</i>
+                    <span id="modal-venue"></span>
+                </div>
+                <div class="info-item">
+                    <i class="icon">⏰</i>
+                    <span id="modal-time"></span>
+                </div>
+            </div>
+
+            <!-- Раздел для описания (если оно есть в API) -->
+            <p id="modal-description" class="modal-description"></p>
+            
+            <div class="modal-footer">
+                <a id="modal-link" href="#" target="_blank" class="modal-action-btn">
+                    Купить билеты
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="pagination-controls">
+    <div id="pagination-numbers" class="pagination-numbers"></div>
+</div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-p">© 2021 | All Rights Reserved | Developed with ♥ by GoIT Students</p>
+        </div>
+    </footer>
+    <script type="module" src="./main.js"></script>
+    </body>
+    </html>
